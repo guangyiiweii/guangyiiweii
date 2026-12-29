@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Guangyi Wei
+
+大家好，我是一名内容创作者，也是一位软件开发爱好者。
+
+平时专注于内容创作，也对 AI、软件开发和新技术充满兴趣。
+
+喜欢探索新事物，学习新技能，并尝试将自己的想法转化为实际项目。
+
+**Keep Learning. Keep Creating. Keep Building.**
