@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 # Hi, I'm Guangyi Wei
 
-大家好，我是一名内容创作者，也是一位软件开发爱好者。
+大家好，我是一名全网千万粉丝内容创作者，也是一位软件开发爱好者。
 
 平时专注于内容创作，也对 AI、软件开发和新技术充满兴趣。
 
